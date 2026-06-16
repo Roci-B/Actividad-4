@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles/index.css">
+    <title>Formulario de Registro</title>
+</head>
+<body>
+    <main>
+        <section>
+            <div class="titulo-principal">
+                <h2>Registro</h2>
+                <h3>Completá tus datos</h3>
+            </div>
+            <form id="formulario-registro" method="get" action="resultado.html">
+                <div class="formulario formulario-contacto">
+                    <div class="linea-formulario">
+                        <label for="nombre">Nombre: </label>
+                        <input type="text" id="nombre" name="nombre">
+                        <span class="error" id="error-nombre"></span>
+                    </div>
+                    <div class="linea-formulario">
+                        <label for="email">Email: </label>
+                        <input type="email" id="email" name="email">
+                        <span class="error" id="error-email"></span>
+                    </div>
+                    <div class="linea-formulario">
+                        <label for="edad">Edad: </label>
+                        <input type="number" id="edad" name="edad">
+                        <span class="error" id="error-edad"></span>
+                    </div>
+                    <div class="linea-formulario">
+                        <label for="pais">País: </label>
+                        <select id="pais" name="pais">
+                            <option value="">Seleccioná un país</option>
+                            <option value="argentina">Argentina</option>
+                            <option value="brasil">Brasil</option>
+                            <option value="chile">Chile</option>
+                            <option value="colombia">Colombia</option>
+                            <option value="mexico">México</option>
+                            <option value="peru">Perú</option>
+                            <option value="uruguay">Uruguay</option>
+                        </select>
+                        <span class="error" id="error-pais"></span>
+                    </div>
+                    <div class="linea-formulario">
+                        <label for="terminos">Acepto los términos y condiciones</label>
+                        <input type="checkbox" id="terminos" name="terminos">
+                        <span class="error" id="error-terminos"></span>
+                    </div>
+                    <div class="botones-formulario">
+                        <button type="submit">Enviar</button>
+                    </div>
+                </div>
+            </form>
+        </section>
+    </main>
+    <script src="scripts/formulario.js"></script>
+</body>
+</html>
